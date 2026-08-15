@@ -176,3 +176,12 @@ body {
 .custom-cursor-hoverable {
   cursor: none;
 }
+
+/* Hide scrollbar for horizontal scroll containers */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

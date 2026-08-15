@@ -116,7 +116,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         <motion.button
           onClick={handleWishlistToggle}
           whileTap={{ scale: 0.8 }}
-          className="hoverable-btn absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-brand-bg/90 backdrop-blur-sm border border-brand-muted/20 flex items-center justify-center text-brand-primary hover:text-red-500 transition-all shadow-sm"
+          className="hoverable-btn absolute top-3 right-3 z-10 w-11 h-11 md:w-9 md:h-9 rounded-full bg-brand-bg/90 backdrop-blur-sm border border-brand-muted/20 flex items-center justify-center text-brand-primary hover:text-red-500 transition-all shadow-sm"
           aria-label="Toggle Wishlist"
         >
           <AnimatePresence mode="wait" initial={false}>
@@ -192,7 +192,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             onClick={handleAddToCart}
             whileTap={{ scale: 0.95 }}
             className={cn(
-              "hoverable-btn flex items-center space-x-2 px-4 py-2.5 rounded-md text-xs font-semibold tracking-wider uppercase transition-colors shadow-sm duration-300 w-24 justify-center relative overflow-hidden",
+              "hoverable-btn flex items-center space-x-2 px-4 py-2.5 rounded-md text-xs font-semibold tracking-wider uppercase transition-colors shadow-sm duration-300 w-full sm:w-24 min-h-[44px] sm:min-h-[0] justify-center relative overflow-hidden",
               isAdded ? "bg-emerald-600 text-white" : "bg-brand-secondary hover:bg-brand-primary text-brand-bg"
             )}
           >

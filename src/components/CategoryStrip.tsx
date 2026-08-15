@@ -36,7 +36,7 @@ export default function CategoryStrip({ activeCategory, onCategoryChange }: Cate
     hidden: { opacity: 1 },
     show: {
       opacity: 1,
-      transition: { staggerChildren: prefersReducedMotion ? 0 : 0.08, delayChildren: 0.1 },
+      transition: { staggerChildren: 0.08, delayChildren: 0.1 },
     },
   };
 
@@ -60,39 +60,33 @@ export default function CategoryStrip({ activeCategory, onCategoryChange }: Cate
           <div className="w-12 h-[1px] bg-brand-accent mx-auto mt-3" />
         </div>
 
-        {/* Constant category marquee */}
+        {/* Responsive Category Grid/Scroll */}
         <motion.div
           variants={containerVariants}
-          initial={false}
-          animate="show"
-          className="overflow-hidden pb-4 px-4 lg:px-0"
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true }}
+          className="pb-4"
         >
+          {/* Use scroll-snap for mobile, wrap for desktop */}
           <motion.div
-            className={cn(
-              "flex w-max items-center gap-4",
-              !prefersReducedMotion && "category-marquee-track"
-            )}
+            className="flex overflow-x-auto snap-x snap-mandatory gap-4 lg:gap-6 lg:flex-wrap lg:justify-center pb-6 hide-scrollbar -mx-4 px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0"
           >
-          {renderedCategories.map((cat, index) => {
+          {categories.map((cat) => {
             const isActive = activeCategory === cat.id;
             const Icon = cat.icon;
-            const copyIndex = Math.floor(index / categories.length);
             return (
               <motion.button
                 variants={cardVariants}
-                key={`${copyIndex}-${cat.id}`}
+                key={cat.id}
                 onClick={() => onCategoryChange(cat.id)}
-                className="hoverable-btn flex-shrink-0 focus:outline-none"
+                className="hoverable-btn flex-shrink-0 snap-center focus:outline-none w-[75vw] sm:w-[45vw] lg:w-48 xl:w-56"
               >
                 <motion.div
                   whileHover={prefersReducedMotion ? {} : { y: -6, scale: 1.02, boxShadow: "0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)" }}
-                  transition={
-                    isActive && !prefersReducedMotion
-                      ? { repeat: Infinity, duration: 3, ease: "easeInOut" }
-                      : { type: "spring", stiffness: 400, damping: 25 }
-                  }
+                  transition={{ type: "spring", stiffness: 400, damping: 25 }}
                   className={cn(
-                    "w-44 p-5 rounded-lg border text-left transition-all duration-300 relative overflow-hidden",
+                    "w-full h-full p-5 rounded-lg border text-left transition-all duration-300 relative overflow-hidden",
                     isActive
                       ? "bg-brand-primary border-brand-primary text-brand-bg shadow-md"
                       : "bg-brand-bg border-brand-muted/40 text-brand-primary hover:border-brand-accent/60"
@@ -130,7 +124,7 @@ export default function CategoryStrip({ activeCategory, onCategoryChange }: Cate
                   {/* Active Border Bar */}
                   {isActive && (
                     <motion.div
-                      layoutId={copyIndex === 0 ? "activeCategoryIndicator" : undefined}
+                      layoutId="activeCategoryIndicator"
                       className="absolute bottom-0 left-0 right-0 h-1 bg-brand-accent"
                       transition={{ type: "spring", stiffness: 380, damping: 30 }}
                     />

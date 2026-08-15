@@ -116,7 +116,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
             </AnimatePresence>
             <button
               onClick={() => setIsSearchVisible(!isSearchVisible)}
-              className="hoverable-btn p-2 text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
+              className="hoverable-btn p-3 md:p-2 flex items-center justify-center min-w-[44px] min-h-[44px] md:min-w-0 md:min-h-0 text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
               aria-label="Toggle Search"
             >
               <Search className="w-5 h-5" />
@@ -126,7 +126,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
           {/* Wishlist Link */}
           <Link
             href="#products"
-            className="hoverable-btn p-2 relative text-brand-primary hover:text-brand-accent transition-colors"
+            className="hoverable-btn p-3 md:p-2 flex items-center justify-center min-w-[44px] min-h-[44px] md:min-w-0 md:min-h-0 relative text-brand-primary hover:text-brand-accent transition-colors"
             aria-label="Wishlist"
           >
             <Heart className="w-5 h-5" />
@@ -140,7 +140,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
           {/* Cart Bag Trigger */}
           <button
             onClick={() => toggleCart(true)}
-            className="hoverable-btn p-2 relative text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
+            className="hoverable-btn p-3 md:p-2 flex items-center justify-center min-w-[44px] min-h-[44px] md:min-w-0 md:min-h-0 relative text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
             aria-label="Open Cart"
           >
             <motion.div
@@ -168,7 +168,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden p-2 -mr-2 text-brand-primary hover:text-brand-accent focus:outline-none"
+            className="lg:hidden p-3 -mr-3 flex items-center justify-center min-w-[44px] min-h-[44px] text-brand-primary hover:text-brand-accent focus:outline-none"
             aria-label="Toggle Menu"
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -212,7 +212,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="text-brand-secondary hover:text-brand-accent py-2 flex items-center space-x-2"
+                className="text-brand-secondary hover:text-brand-accent py-3 min-h-[44px] flex items-center space-x-2"
               >
                 <span>Order via WhatsApp</span>
                 <span className="text-emerald-500 text-xs">● Live</span>

@@ -19,7 +19,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-brand-dark text-brand-light border-t border-brand-muted/10 pt-16 pb-24 md:pb-16 relative overflow-hidden">
+    <footer className="bg-brand-dark text-brand-light border-t border-brand-muted/10 pt-12 md:pt-16 pb-24 md:pb-16 relative overflow-hidden">
       
       {/* Subtle organic leaves logo overlay on background */}
       <div className="absolute left-[5%] bottom-[5%] opacity-[0.03] text-brand-light pointer-events-none">
@@ -57,7 +57,7 @@ export default function Footer() {
                   href="#"
                   whileHover={{ scale: 1.15, rotate: 5 }}
                   whileTap={{ scale: 0.95 }}
-                  className="hoverable-btn text-brand-light/60 hover:text-brand-accent transition-colors block"
+                  className="hoverable-btn text-brand-light/60 hover:text-brand-accent transition-colors block p-3 -ml-3 md:p-0 md:ml-0 min-w-[44px] min-h-[44px] md:min-w-0 md:min-h-0 flex items-center justify-center"
                   aria-label={Social.label}
                 >
                   <Social.icon className="w-5 h-5" />
@@ -71,24 +71,24 @@ export default function Footer() {
             <h4 className="serif-header text-sm font-semibold tracking-wider text-brand-bg uppercase">
               The Pantry Nav
             </h4>
-            <ul className="space-y-2.5 text-xs text-brand-light/75 font-sans">
+            <ul className="text-xs text-brand-light/75 font-sans flex flex-col">
               <li>
-                <Link href="#products" className="hover:text-brand-accent transition-colors">
+                <Link href="#products" className="hover:text-brand-accent transition-colors block py-3 md:py-1 min-h-[44px] md:min-h-[auto] flex items-center">
                   Our Whole Almonds
                 </Link>
               </li>
               <li>
-                <Link href="#products" className="hover:text-brand-accent transition-colors">
+                <Link href="#products" className="hover:text-brand-accent transition-colors block py-3 md:py-1 min-h-[44px] md:min-h-[auto] flex items-center">
                   Konkan Cashews
                 </Link>
               </li>
               <li>
-                <Link href="#products" className="hover:text-brand-accent transition-colors">
+                <Link href="#products" className="hover:text-brand-accent transition-colors block py-3 md:py-1 min-h-[44px] md:min-h-[auto] flex items-center">
                   Jordan Valley Dates
                 </Link>
               </li>
               <li>
-                <Link href="#story" className="hover:text-brand-accent transition-colors">
+                <Link href="#story" className="hover:text-brand-accent transition-colors block py-3 md:py-1 min-h-[44px] md:min-h-[auto] flex items-center">
                   Sourcing &amp; Heritage
                 </Link>
               </li>
@@ -120,13 +120,13 @@ export default function Footer() {
                 placeholder="Enter your email address"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="bg-brand-light/10 text-brand-bg text-xs border border-brand-light/20 px-3 py-3 rounded-l-md focus:outline-none focus:border-brand-accent flex-grow font-sans placeholder-brand-light/40 relative z-10"
+                className="bg-brand-light/10 text-brand-bg text-xs border border-brand-light/20 px-3 py-3 min-h-[44px] rounded-l-md focus:outline-none focus:border-brand-accent flex-grow font-sans placeholder-brand-light/40 relative z-10"
               />
               <motion.button
                 type="submit"
                 whileHover={{ backgroundColor: "#e2c565" }}
                 whileTap={{ scale: 0.95 }}
-                className="hoverable-btn bg-brand-accent text-brand-dark px-4 py-3 rounded-r-md transition-colors flex items-center justify-center focus:outline-none relative z-10"
+                className="hoverable-btn bg-brand-accent text-brand-dark px-4 py-3 min-h-[44px] rounded-r-md transition-colors flex items-center justify-center focus:outline-none relative z-10"
                 aria-label="Subscribe"
               >
                 {subscribed ? (
@@ -169,10 +169,10 @@ export default function Footer() {
         {/* Lower Footer Area */}
         <div className="mt-12 pt-8 border-t border-brand-muted/10 flex flex-col sm:flex-row items-center justify-between text-[10px] text-brand-light/40 space-y-4 sm:space-y-0 font-sans">
           <p>© 2026 Kesar &amp; Co. All Rights Reserved. Crafted for purveyance.</p>
-          <div className="flex space-x-6">
-            <a href="#" className="hover:text-brand-accent transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-brand-accent transition-colors">Terms of Purveyance</a>
-            <a href="#" className="hover:text-brand-accent transition-colors">Sitemap</a>
+          <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+            <a href="#" className="hover:text-brand-accent transition-colors block py-2 sm:py-0 min-h-[44px] sm:min-h-[auto] flex items-center">Privacy Policy</a>
+            <a href="#" className="hover:text-brand-accent transition-colors block py-2 sm:py-0 min-h-[44px] sm:min-h-[auto] flex items-center">Terms of Purveyance</a>
+            <a href="#" className="hover:text-brand-accent transition-colors block py-2 sm:py-0 min-h-[44px] sm:min-h-[auto] flex items-center">Sitemap</a>
           </div>
         </div>
 

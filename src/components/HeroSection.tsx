@@ -112,7 +112,7 @@ export default function HeroSection() {
             </motion.div>
 
             {/* Headline */}
-            <h1 className="serif-header text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-[1.02] text-brand-primary drop-shadow-[0_3px_20px_rgba(251,249,244,1)]">
+            <h1 className="serif-header text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.02] text-brand-primary drop-shadow-[0_3px_20px_rgba(251,249,244,1)]">
               <motion.div className="flex flex-wrap justify-center gap-x-[0.2em] mb-2" variants={containerVariants}>
                 {line1.map((word, i) => (
                   <motion.span key={i} variants={wordVariants} className="inline-block">{word}</motion.span>
@@ -126,7 +126,7 @@ export default function HeroSection() {
             </h1>
 
             {/* Subheadline */}
-            <motion.p variants={itemVariants} className="sans-body text-base md:text-lg text-brand-primary leading-relaxed max-w-xl mx-auto bg-brand-bg/72 px-4 py-2 rounded-md backdrop-blur-sm shadow-sm">
+            <motion.p variants={itemVariants} className="sans-body text-sm sm:text-base md:text-lg text-brand-primary leading-relaxed max-w-xl mx-auto bg-brand-bg/72 px-4 py-2 rounded-md backdrop-blur-sm shadow-sm">
               Welcome to <strong className="font-semibold text-brand-primary">Kesar &amp; Co.</strong>, where heritage quality meets natural wellness. Discover our hand-picked selection.
             </motion.p>
           </motion.div>

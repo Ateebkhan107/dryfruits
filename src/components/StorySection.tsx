@@ -39,7 +39,7 @@ export default function StorySection() {
   const yBadge = useTransform(scrollYProgress, [0, 1], ["15%", "-15%"]);
 
   return (
-    <section ref={sectionRef} id="story" className="py-20 bg-brand-light/30 border-t border-b border-brand-muted/20 relative overflow-hidden">
+    <section ref={sectionRef} id="story" className="py-12 md:py-20 bg-brand-light/30 border-t border-b border-brand-muted/20 relative overflow-hidden">
       
       {/* Background accents with parallax */}
       <motion.div 
@@ -95,7 +95,7 @@ export default function StorySection() {
               <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-brand-accent block">
                 The Heritage Story
               </span>
-              <h2 className="serif-header text-3xl sm:text-4xl font-medium text-brand-primary leading-tight">
+              <h2 className="serif-header text-3xl sm:text-4xl md:text-5xl font-medium text-brand-primary leading-tight">
                 Honoring the Ancient Soils
                 <br />
                 <span className="italic text-brand-secondary font-normal">of the Spice Roads.</span>

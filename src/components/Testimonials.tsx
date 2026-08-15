@@ -97,7 +97,7 @@ export default function Testimonials() {
   const current = testimonials[activeIndex];
 
   return (
-    <section id="testimonials" className="py-20 bg-transparent relative overflow-hidden">
+    <section id="testimonials" className="py-12 md:py-20 bg-transparent relative overflow-hidden">
       
       {/* Decorative lines / grid */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
@@ -160,7 +160,7 @@ export default function Testimonials() {
         <div className="flex items-center justify-center space-x-4 mt-8">
           <button
             onClick={handlePrev}
-            className="hoverable-btn p-3 rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
+            className="hoverable-btn p-3 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
             aria-label="Previous Review"
           >
             <ChevronLeft className="w-5 h-5" />
@@ -175,17 +175,19 @@ export default function Testimonials() {
                   setDirection(i > activeIndex ? 1 : -1);
                   setActiveIndex(i);
                 }}
-                className={`w-2 h-2 rounded-full transition-all duration-350 focus:outline-none ${
-                  i === activeIndex ? "bg-brand-secondary w-6" : "bg-brand-muted hover:bg-brand-primary/40"
-                }`}
+                className={`min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 flex items-center justify-center transition-all duration-350 focus:outline-none p-2 sm:p-0`}
                 aria-label={`Go to slide ${i + 1}`}
-              />
+              >
+                <div className={`w-2 h-2 rounded-full transition-all duration-350 ${
+                  i === activeIndex ? "bg-brand-secondary w-6" : "bg-brand-muted hover:bg-brand-primary/40"
+                }`} />
+              </button>
             ))}
           </div>
 
           <button
             onClick={handleNext}
-            className="hoverable-btn p-3 rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
+            className="hoverable-btn p-3 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
             aria-label="Next Review"
           >
             <ChevronRight className="w-5 h-5" />
