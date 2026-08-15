@@ -116,7 +116,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
             </AnimatePresence>
             <button
               onClick={() => setIsSearchVisible(!isSearchVisible)}
-              className="hoverable-btn text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
+              className="hoverable-btn p-2 text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
               aria-label="Toggle Search"
             >
               <Search className="w-5 h-5" />
@@ -126,12 +126,12 @@ export default function Header({ onSearchChange }: HeaderProps) {
           {/* Wishlist Link */}
           <Link
             href="#products"
-            className="hoverable-btn relative text-brand-primary hover:text-brand-accent transition-colors"
+            className="hoverable-btn p-2 relative text-brand-primary hover:text-brand-accent transition-colors"
             aria-label="Wishlist"
           >
             <Heart className="w-5 h-5" />
             {isHydrated && wishlistCount > 0 && (
-              <span className="absolute -top-2 -right-2 bg-brand-accent text-brand-primary text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center border border-brand-bg">
+              <span className="absolute top-0 right-0 bg-brand-accent text-brand-primary text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center border border-brand-bg">
                 {wishlistCount}
               </span>
             )}
@@ -140,7 +140,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
           {/* Cart Bag Trigger */}
           <button
             onClick={() => toggleCart(true)}
-            className="hoverable-btn relative text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
+            className="hoverable-btn p-2 relative text-brand-primary hover:text-brand-accent transition-colors focus:outline-none"
             aria-label="Open Cart"
           >
             <motion.div
@@ -158,7 +158,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
                 initial={prefersReducedMotion ? { opacity: 0 } : { scale: 0.5, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 transition={{ type: "spring", stiffness: 400, damping: 20 }}
-                className="absolute -top-2 -right-2 bg-brand-secondary text-brand-bg text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center border border-brand-bg"
+                className="absolute top-0 right-0 bg-brand-secondary text-brand-bg text-[10px] font-bold rounded-full w-4 h-4 flex items-center justify-center border border-brand-bg"
               >
                 {itemsCount}
               </motion.span>
@@ -168,7 +168,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden text-brand-primary hover:text-brand-accent focus:outline-none"
+            className="lg:hidden p-2 -mr-2 text-brand-primary hover:text-brand-accent focus:outline-none"
             aria-label="Toggle Menu"
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

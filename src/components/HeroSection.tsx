@@ -54,11 +54,11 @@ export default function HeroSection() {
   const line2 = "Infused by Saffron.".split(" ");
 
   return (
-    <section ref={sectionRef} className="relative h-[200vh] bg-brand-bg">
+    <section ref={sectionRef} className="relative min-h-[200svh] bg-brand-bg">
       {/* Sticky container that stays in viewport while scrolling through the 200vh */}
       <motion.div
         style={{ scale: heroScale, borderRadius: heroRadius }}
-        className="sticky top-0 h-screen w-full flex flex-col items-center justify-center overflow-hidden origin-top"
+        className="sticky top-0 h-[100svh] w-full flex flex-col items-center justify-center overflow-hidden origin-top"
       >
         {/* Video Background */}
         <div className="absolute inset-0 z-0 bg-brand-dark">

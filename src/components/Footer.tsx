@@ -19,7 +19,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-brand-dark text-brand-light border-t border-brand-muted/10 py-16 relative overflow-hidden">
+    <footer className="bg-brand-dark text-brand-light border-t border-brand-muted/10 pt-16 pb-24 md:pb-16 relative overflow-hidden">
       
       {/* Subtle organic leaves logo overlay on background */}
       <div className="absolute left-[5%] bottom-[5%] opacity-[0.03] text-brand-light pointer-events-none">

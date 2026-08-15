@@ -30,7 +30,7 @@ function FloatingSilhouettes() {
   if (prefersReducedMotion) return null;
 
   return (
-    <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
+    <div className="absolute inset-0 overflow-hidden pointer-events-none z-0 hidden md:block">
       {shapes.map((shape, i) => (
         <motion.div
           key={i}
@@ -190,7 +190,7 @@ export default function ProductGrid({ selectedCategory, searchQuery }: ProductGr
             {/* Mobile Filter Button */}
             <button
               onClick={() => setShowMobileFilters(!showMobileFilters)}
-              className="md:hidden flex items-center space-x-2 bg-brand-light/30 px-3 py-2 rounded-md border border-brand-muted/30 text-xs font-semibold text-brand-primary"
+              className="md:hidden flex items-center space-x-2 bg-brand-light/30 px-3 py-2 rounded-md border border-brand-muted/30 text-xs font-semibold text-brand-primary min-h-[44px]"
             >
               <SlidersHorizontal className="w-4 h-4" />
               <span>Filters</span>
@@ -239,7 +239,7 @@ export default function ProductGrid({ selectedCategory, searchQuery }: ProductGr
             {appliedMaxPrice < 3500 && (
               <span className="inline-flex items-center space-x-1.5 px-2.5 py-1 bg-brand-light rounded-sm text-brand-primary border border-brand-muted/30">
                 <span>Under ₹{appliedMaxPrice}</span>
-                <button onClick={() => { setAppliedMaxPrice(3500); setPreviewMaxPrice(3500); }} className="hover:text-brand-accent">
+                <button onClick={() => { setAppliedMaxPrice(3500); setPreviewMaxPrice(3500); }} className="hover:text-brand-accent p-1 -mr-1">
                   <X className="w-3 h-3" />
                 </button>
               </span>
@@ -247,14 +247,14 @@ export default function ProductGrid({ selectedCategory, searchQuery }: ProductGr
             {sortBy !== "popular" && (
               <span className="inline-flex items-center space-x-1.5 px-2.5 py-1 bg-brand-light rounded-sm text-brand-primary border border-brand-muted/30">
                 <span>Sorted</span>
-                <button onClick={() => setSortBy("popular")} className="hover:text-brand-accent">
+                <button onClick={() => setSortBy("popular")} className="hover:text-brand-accent p-1 -mr-1">
                   <X className="w-3 h-3" />
                 </button>
               </span>
             )}
             <button
               onClick={handleResetFilters}
-              className="text-[10px] uppercase font-bold text-brand-secondary hover:text-brand-accent transition-colors ml-2"
+              className="text-[10px] uppercase font-bold text-brand-secondary hover:text-brand-accent transition-colors ml-2 p-2"
             >
               Clear All
             </button>

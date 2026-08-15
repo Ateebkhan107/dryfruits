@@ -160,7 +160,7 @@ export default function Testimonials() {
         <div className="flex items-center justify-center space-x-4 mt-8">
           <button
             onClick={handlePrev}
-            className="hoverable-btn p-2 rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
+            className="hoverable-btn p-3 rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
             aria-label="Previous Review"
           >
             <ChevronLeft className="w-5 h-5" />
@@ -185,7 +185,7 @@ export default function Testimonials() {
 
           <button
             onClick={handleNext}
-            className="hoverable-btn p-2 rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
+            className="hoverable-btn p-3 rounded-full border border-brand-muted hover:border-brand-primary text-brand-primary transition-colors focus:outline-none"
             aria-label="Next Review"
           >
             <ChevronRight className="w-5 h-5" />

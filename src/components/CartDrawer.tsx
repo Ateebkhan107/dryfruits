@@ -81,7 +81,7 @@ export default function CartDrawer() {
               </div>
               <button
                 onClick={() => toggleCart(false)}
-                className="hoverable-btn p-1.5 rounded-full hover:bg-brand-light/55 text-brand-primary/60 hover:text-brand-primary transition-colors focus:outline-none"
+                className="hoverable-btn p-2 rounded-full hover:bg-brand-light/55 text-brand-primary/60 hover:text-brand-primary transition-colors focus:outline-none"
                 aria-label="Close Cart"
               >
                 <X className="w-5 h-5" />
@@ -156,17 +156,17 @@ export default function CartDrawer() {
                           <div className="flex items-center border border-brand-muted/60 rounded-md bg-brand-bg">
                             <button
                               onClick={() => updateQuantity(item.product.id, item.quantity - 1)}
-                              className="hoverable-btn p-1.5 text-brand-primary/70 hover:text-brand-primary focus:outline-none"
+                              className="hoverable-btn p-2.5 text-brand-primary/70 hover:text-brand-primary focus:outline-none"
                               aria-label="Decrease Quantity"
                             >
                               <Minus className="w-3 h-3" />
                             </button>
-                            <span className="px-3 text-xs font-semibold text-brand-primary">
+                            <span className="px-1 text-xs font-semibold text-brand-primary min-w-[20px] text-center">
                               {item.quantity}
                             </span>
                             <button
                               onClick={() => updateQuantity(item.product.id, item.quantity + 1)}
-                              className="hoverable-btn p-1.5 text-brand-primary/70 hover:text-brand-primary focus:outline-none"
+                              className="hoverable-btn p-2.5 text-brand-primary/70 hover:text-brand-primary focus:outline-none"
                               aria-label="Increase Quantity"
                             >
                               <Plus className="w-3 h-3" />
@@ -175,7 +175,7 @@ export default function CartDrawer() {
 
                           <button
                             onClick={() => removeFromCart(item.product.id)}
-                            className="hoverable-btn text-brand-primary/40 hover:text-red-500 transition-colors focus:outline-none"
+                            className="hoverable-btn p-2.5 -mr-2.5 text-brand-primary/40 hover:text-red-500 transition-colors focus:outline-none"
                             aria-label="Delete Item"
                           >
                             <Trash2 className="w-4 h-4" />
