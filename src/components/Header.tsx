@@ -55,7 +55,7 @@ export default function Header({ onSearchChange }: HeaderProps) {
       className="sticky top-0 z-40 transition-colors"
       style={prefersReducedMotion ? { backgroundColor: "rgba(251, 249, 244, 0.95)", borderBottom: "1px solid rgba(212, 175, 55, 0.2)" } : { backgroundColor: headerBg, borderBottomColor: headerBorder, backdropFilter: headerBlur }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 md:py-4 flex items-center justify-between min-h-[80px]">
         
         {/* Left Side: Navigation Links (Desktop) */}
         <nav className="hidden lg:flex items-center space-x-8 text-sm font-medium tracking-widest uppercase">

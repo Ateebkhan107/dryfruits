@@ -146,7 +146,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       </Link>
 
       {/* Product Details & Actions */}
-      <div className="p-5 flex-grow flex flex-col justify-between space-y-4">
+      <div className="p-3 sm:p-5 flex-grow flex flex-col justify-between space-y-3 sm:space-y-4">
         <div>
           {/* Rating */}
           <motion.div variants={itemVariants} className="flex items-center space-x-1.5 mb-1.5">
@@ -169,7 +169,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           {/* Name & Short Description */}
           <motion.div variants={itemVariants}>
             <Link href={`/product/${product.id}`} className="block group-hover:text-brand-secondary transition-colors">
-              <h3 className="serif-header font-semibold text-lg text-brand-primary group-hover:underline decoration-brand-accent decoration-1 underline-offset-4">
+              <h3 className="serif-header font-semibold text-sm sm:text-lg text-brand-primary group-hover:underline decoration-brand-accent decoration-1 underline-offset-4 line-clamp-2">
                 {product.name}
               </h3>
             </Link>
@@ -183,7 +183,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         <motion.div variants={itemVariants} className="flex items-center justify-between pt-3 border-t border-brand-muted/30">
           <div className="flex flex-col">
             <span className="text-[9px] uppercase tracking-wider text-brand-primary/40">Price</span>
-            <span className="serif-header text-lg font-bold text-brand-primary">
+            <span className="serif-header text-sm sm:text-lg font-bold text-brand-primary">
               {formatINR(product.price)}
             </span>
           </div>
@@ -192,7 +192,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             onClick={handleAddToCart}
             whileTap={{ scale: 0.95 }}
             className={cn(
-              "hoverable-btn flex items-center space-x-2 px-4 py-2.5 rounded-md text-xs font-semibold tracking-wider uppercase transition-colors shadow-sm duration-300 w-full sm:w-24 min-h-[44px] sm:min-h-[0] justify-center relative overflow-hidden",
+              "hoverable-btn flex items-center justify-center space-x-1.5 px-2 sm:px-4 rounded-md text-[10px] sm:text-xs font-semibold tracking-wider uppercase transition-colors shadow-sm duration-300 min-h-[44px] flex-shrink-0 relative overflow-hidden",
               isAdded ? "bg-emerald-600 text-white" : "bg-brand-secondary hover:bg-brand-primary text-brand-bg"
             )}
           >
